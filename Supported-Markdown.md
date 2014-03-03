@@ -34,3 +34,12 @@ The footnotes are rendered in a `<div>` element with `title="footnotes"` and the
 
 Take extra care in not using prohibited elements (see [here](http://dev.evernote.com/doc/articles/enml.php)).
 Evernote will complain if you use unsupported elements (such as `<style>`) or unsupported attributes (such as `class` or `id`).
+If you wish to have the code within a raw html block interpreted as Markdown, specify a `markdown="1"` attribute for the outermost element:
+
+```html
+<div markdown="1">
+**Note**:
+
+This is important!
+</div>
+```
