@@ -1,6 +1,4 @@
-# The Open Note Command
-
-The command to open a note is
+The command to open/search a note is
 
     open_evernote_note
 
