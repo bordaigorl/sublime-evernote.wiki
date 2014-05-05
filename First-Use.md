@@ -14,3 +14,28 @@ If you want to revoke access to your notes via the Developer Token, or generate 
 <https://www.evernote.com/AuthorizedServices.action>
 
 and revoke access to it first and grant access back to the plugin using the "Reconfigure Evernote" command in Sublime Text.
+
+
+# A note for Chinese users (yinxiang.com)
+
+The configuration step is meant to work for users registered at the domain `evernote.com`.
+The plugin is however perfectly compatible with the Chinese domain for Evernote, `yinxiang.com`.
+Here's how to configure it for `yinxiang.com`:
+
+1. Goto <https://app.yinxiang.com/api/DeveloperToken.action>, login if prompted
+2. You will get two pieces of information from that page:
+  * your **Developer Key Token**: a long string starting with `S=`
+  * the **NoteStore URL**: an URL starting with ` https://app.yinxiang.com/shard`
+3. In Sublime Text go to `Preferences > Package Settings > Evernote > Settings - User`
+4. In the settings file you will find two keys (if not create them):
+  * `token`
+  * `noteStoreUrl`
+5. Copy your developer key as the value of the `token` setting:
+
+        "token": "S=.............................",
+
+6. Copy your note store URL into the `noteStoreUrl` setting *replacing `https://` with `http://`*:
+
+        "noteStoreUrl": "http://app.yinxiang.com/shard..../notestore",
+
+7. Save the settings file and try to open a note to verify the process has been successful 
