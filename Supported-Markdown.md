@@ -43,3 +43,54 @@ If you wish to have the code within a raw html block interpreted as Markdown, sp
 This is important!
 </div>
 ```
+
+### Code Friendly Extension
+
+With the `code_friendly` setting you can switch on and off the extension that disables parsing of `_` so that variables like `my_long_var` are kept verbatim in the generated HTML.
+Make sure you change this setting in your `Evernote.sublime-settings` file, accessible from `Preferences > Package Settings > Evernote > Settings – User`.
+
+### Tables
+
+HTML tables are supported. Just put `<table>` and `</table>` each in a single line to enclose the table and put valid HTML inside (use `<tr>` and `<td>` to create rows and cells).
+For example:
+
+```html
+<table>
+<tr>
+<td>Hi</td>
+<td>There</td>
+</tr>
+</table>
+```
+
+If you wish to use markdown in the cells just use `<table markdown="1">`.
+
+Special syntax for tables can be enabled using the `wiki_tables` setting.
+Then you can write tables using the WikiTables syntax [documented here][wikitables].
+Make sure you change this setting in your `Evernote.sublime-settings` file, accessible from `Preferences > Package Settings > Evernote > Settings – User`.
+For example, with `wiki_tables` set to `true`, this:
+
+```
+|| *Year* || *Temperature (low)* || *Temperature (high)* ||
+|| 1900 || -10 || 25 ||
+|| 1910 || -15 || 30 ||
+|| 1920 || -10 || 32 ||
+|| 1930 || _N/A_ || _N/A_ ||
+|| 1940 || -2 || 40 ||
+```
+
+gets turned into this
+
+| *Year* | *Temperature (low)* | *Temperature (high)* |
+|--------|---------------------|----------------------|
+| 1900 | -10 | 25 |
+| 1910 | -15 | 30 |
+| 1920 | -10 | 32 |
+| 1930 | _N/A_ | _N/A_ |
+| 1940 | -2 | 40 |
+
+The style can be controlled via the `inline_css` settings (specifically using the `table`, `td`, `tr`, `tr:odd` and `tr:even` keys). The default `Evernote.sublime-settings` file contains predefined styles that mimic GitHub tables' appearances.
+
+Obviously, if you modify the table from other clients you will loose the original wiki-tables textual formatting and will get a raw HTML table instead on open. 
+
+[wikitables]: https://code.google.com/p/support/wiki/WikiSyntax#Tables
