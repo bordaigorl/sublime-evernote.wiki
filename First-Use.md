@@ -58,5 +58,6 @@ Here's how to configure it for `yinxiang.com`:
          "noteStoreUrl": "你的NoteStore URL",
          "token": "你的Developer Token"
         }
-
-5. 保存设置文件， 你的印象笔记也能正常工作了
+5. token是以`S=`开头的一串字符串
+6. noteStoreUrl是一段http地址，但这里你需要手动将`https`替换成`http`
+7. 保存设置文件，尝试打开一个笔记确保你的印象笔记能正常工作了
