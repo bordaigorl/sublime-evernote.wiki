@@ -1,6 +1,9 @@
 The Evernote plugin supports two-way Markdown editing of notes.
 Two-way here means that not only can you write your notes in Markdown and have them converted to rich-text notes when saving them to Evernote, but you also can open a note and have it converted back to editable Markdown, from the rich-text version stored on Evernote.
 
+This page documents the Markdown syntax supported by the Evernote plugin.
+For how to style the generated HTML, see the [[Styling]] page.
+
 When opening, from Sublime Text, a note stored on Evernote, two of the following can happen:
 
 1. if the note was created/last updated with the plugin then the Markdown code will be derived from an hidden element of the note and will match exactly the code you wrote to generate the note's content;
