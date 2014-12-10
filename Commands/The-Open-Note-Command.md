@@ -2,9 +2,9 @@ The command to open/search a note is
 
     open_evernote_note
 
-it accepts the following parameters:
+it accepts the following arguments:
 
-Param           | Description
+Argument        | Description
 ----------------|------------------------------------------
 `note_guid`     | The unique id of a note to be opened
 `from_notebook` | A notebook's title
@@ -14,17 +14,28 @@ Param           | Description
 `ascending`     | If `true` order in ascending order
 `convert`       | If `true` convert the contents to Markdown (default is true)
 
+
 # Usage
 
-The `open_evernote_note` command's parameters control how the note to be opened is selected.
+In a keymap
 
-If `note_guid` is specified, the other parameters are ignored and the note with the specified guid is opened, if found.
+     { "keys": ["super+e"], "command": "open_evernote_note", "args": {"by_searching": "tag:todo"} }
+
+or from the console/a plugin
+
+     window.run_command("open_evernote_note", {"by_searching": "tag:todo "+view.substr(view.sel()[0])})
+
+## Arguments
+
+The `open_evernote_note` command's arguments control how the note to be opened is selected.
+
+If `note_guid` is specified, the other arguments are ignored and the note with the specified guid is opened, if found.
 This can be helpful in defining a key-binding that opens a favourite note.
 
-If `note_guid` is not specified then a palette with a list of notes will be shown so the user can select the one to be opened. The notes in the palette are filtered according to the other parameters as follows.
+If `note_guid` is not specified then a palette with a list of notes will be shown so the user can select the one to be opened. The notes in the palette are filtered according to the other arguments as follows.
 
 If `from_notebook` and/or `with_tags` are specified, the notes in the palette will be filtered by notebook and tags.
-If `by_searching` is `true` then a prompt will ask for a query and the palette will show the results of the search. If `by_searching` is a string, it will be used as the query without prompting. The `from_notebook` and `with_tags` parameters will also be used to filter the results if set. This can be useful to define key-bindings to saved searches.
+If `by_searching` is `true` then a prompt will ask for a query and the palette will show the results of the search. If `by_searching` is a string, it will be used as the query without prompting. The `from_notebook` and `with_tags` arguments will also be used to filter the results if set. This can be useful to define key-bindings to saved searches.
 
 The `order` and `ascending` control the order of the notes displayed in the palette.
 
