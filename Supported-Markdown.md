@@ -7,7 +7,7 @@ For how to style the generated HTML, see the [[Styling]] page.
 When opening, from Sublime Text, a note stored on Evernote, two of the following can happen:
 
 1. if the note was created/last updated with the plugin then the Markdown code will be derived from an hidden element of the note and will match exactly the code you wrote to generate the note's content;
-2. if the note was created/last updated by another client, the Markdown will be recreated from the rich-text internal representation used by Evernote. This is not 100% accurate, as, for instance, there is no way one can infer whether an emphasized element was created using `*...*` or `_..._` so one of the two is picked arbitrarily. Other ambiguities are treated similarly, by either choosing a canonical Markdown representation or by inserting raw HTML.
+2. if the note was created/last updated by another client, the Markdown will be recreated from the rich-text internal representation used by Evernote. This is not 100% accurate, as, for instance, there is no way one can infer whether an emphasized element was created using `*...*` or `_..._` so one of the two is picked according to the [[settings]]. Other ambiguities are treated similarly, by either choosing a canonical Markdown representation or by inserting raw HTML.
 
 ## Supported Markdown extensions
 
@@ -68,8 +68,8 @@ For example:
 
 If you wish to use markdown in the cells just use `<table markdown="1">`.
 
-Special syntax for tables can be enabled using the `wiki_tables` setting.
-Then you can write tables using the WikiTables syntax [documented here][wikitables].
+Special syntax for tables can be enabled using the `wiki_tables` and `gfm_tables` setting.
+Then you can write tables using the WikiTables syntax [documented here][wikitables] or the GFM one [documented here](https://help.github.com/articles/github-flavored-markdown/#tables).
 Make sure you change this setting in your `Evernote.sublime-settings` file, accessible from `Preferences > Package Settings > Evernote > Settings – User`.
 For example, with `wiki_tables` set to `true`, this:
 
@@ -92,7 +92,7 @@ gets turned into this
 | 1930 | _N/A_ | _N/A_ |
 | 1940 | -2 | 40 |
 
-The style can be controlled via the `inline_css` settings (specifically using the `table`, `td`, `tr`, `tr:odd` and `tr:even` keys). The default `Evernote.sublime-settings` file contains predefined styles that mimic GitHub tables' appearances.
+The style can be controlled via the `inline_css` settings (specifically using the `table`, `td`, `th` (GFM only), `tr`, `tr:odd` and `tr:even` keys). The default `Evernote.sublime-settings` file contains predefined styles that mimic GitHub tables' appearances.
 
 Obviously, if you modify the table from other clients you will loose the original wiki-tables textual formatting and will get a raw HTML table instead on open. 
 
