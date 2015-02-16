@@ -18,6 +18,14 @@ Basic Markdown is fully supported.
 Fenced code blocks GitHub style are supported.
 If a language is specified, `pygments` is used to highlight the code.
 
+### Strikethrough and underline
+
+The GFM syntax for strikethrough `~~text~~` is supported in both directions (from and to markdown).
+
+Underlined text is supported by adding the non standard markdown notation
+`==underlined text==`.
+The `==` markup follows the same rules as `**` for strong.
+
 ### Checkboxes
 
 GitHub checklist is supported:
