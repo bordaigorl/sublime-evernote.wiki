@@ -45,3 +45,6 @@
  + Autocomplete in metadata block
  + Unicode chars in tags properly displayed
  + Creation and update dates are displayed in status
+
+[wiki]: <https://github.com/bordaigorl/sublime-evernote/wiki/>
+[wiki-md]: <https://github.com/bordaigorl/sublime-evernote/wiki/Supported-Markdown>
