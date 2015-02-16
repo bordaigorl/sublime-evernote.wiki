@@ -34,8 +34,12 @@ Currently the only elements that can be styled in this way are:
  * `hr`
  * `sup`
  * `blockquote`
+
+These are only applied to markdown generated using the Wiki or GFM tables syntax (if `wiki_tables` or `gfm_tables` are set to true):
+
  * `table`
  * `td`
+ * `th` (only for `gfm_tables`)
  * `tr:odd` (pseudo element for odd rows)
  * `tr:even`  (pseudo element for even rows)
 
