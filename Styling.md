@@ -16,9 +16,10 @@ Here's an example:
     "hr": "color:#9AB39B;background-color:#9AB39B;height:1px;border:none;",
     "sup": "color:#6D6D6D;font-size:1ex",
     "blockquote": "border-left: .5ex solid #BFBFBF; margin-left: 0px; padding-left: 1em; margin-top: 1.4285em; margin-bottom: 1.4285em;",
-    // ONLY USED IF wiki_tables = true
+    // ONLY USED IF wiki_tables or gfm_tables are enabled
     "table": "border-collapse: collapse; border-spacing: 0; margin: 1em;",
     "td": "border: 1px solid #DDD; padding: 6px 13px;",
+    "th": "border: 1px solid #DDD; padding: 6px 13px;",
     "tr:odd": "border: 1px solid #DDD; padding: 6px 13px;",
     "tr:even": "border: 1px solid #DDD; padding: 6px 13px; background-color: #F8F8F8;"
 }
@@ -47,6 +48,8 @@ Additionally `footnotes` can be associated to some style for the `div` containin
 
 The style for `pre` and `code` is set both by the one in the `inline_css` setting and by `pygments` if highlighting is enabled.
 In particular, the background is set by `pygments` *after* the `inline_css` style is installed so to overrule it you need to append `!important` to the relevant style, as done in the example above.
+
+**Note**: the `pre` and `code` styles in `inline_css` are applied to code *blocks*. To customise inline code use the `inline-code` key in `inline_css`.
 
 # Ad-Hoc Styling
 
