@@ -42,11 +42,11 @@ Here's how to configure it for `yinxiang.com`:
 
 ## Chinese translation
 
-### 中国印像笔记用户(app.yinxiang.com)
+### 中国印象笔记用户(app.yinxiang.com)
 
 插件里面应用授权(Reconfigure Authorization)是面向Evernote International用户，
 
-如果你是中国印像笔记用户(app.yinxiang.com)用户，此插件同样适用，
+如果你是中国印象笔记用户(app.yinxiang.com)用户，此插件同样适用，
 只需做以下修改:
 
 1. 到 <https://app.yinxiang.com/api/DeveloperToken.action> 登陆获取应用授权
