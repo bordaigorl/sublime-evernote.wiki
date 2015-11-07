@@ -1,3 +1,17 @@
+## v2.7.0
+
+ + Added Delete Note command
+ + Added Delete Attachment command
+ + Added `default_template` settings to customise new note template
+ + CSS style for `body` customises style for the whole note
+ + New setting `tab_prefix` to add tag to tab of a note
+ + Added Create Notebook command
+ + Added Revert to version on Evernote command
+ + Pygments updated to 2.0.2 (solves conflict with OmniMarkupPreviewer see [#106])
+ + Fix: embedded metadata is updated when note's info is modified by other clients ([#112])
+ + Fix: better warn on close behaviour
+
+
 ## v2.6.0
 
  + Asynchronous operations: save/update/load from server does not block the UI 
@@ -49,6 +63,8 @@
 [wiki]: <https://github.com/bordaigorl/sublime-evernote/wiki/>
 [wiki-md]: <https://github.com/bordaigorl/sublime-evernote/wiki/Supported-Markdown>
 
+[#112]: https://github.com/bordaigorl/sublime-evernote/issues/112
+[#106]: https://github.com/bordaigorl/sublime-evernote/issues/106
 [#51]: https://github.com/bordaigorl/sublime-evernote/issues/51
 [#58]: https://github.com/bordaigorl/sublime-evernote/issues/58
 [#38]: https://github.com/bordaigorl/sublime-evernote/issues/38
