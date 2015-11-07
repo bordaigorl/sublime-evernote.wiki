@@ -27,6 +27,7 @@ Here's an example:
 
 Currently the only elements that can be styled in this way are:
 
+ * `body` for the full note (from version 2.7.0)
  * `pre`
  * `code` this is the style for `code` elements within a `pre` element (blocks)
  * `inline-code` this is the style for inline `code` elements
