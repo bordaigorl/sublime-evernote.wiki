@@ -35,6 +35,14 @@ For more details about the parameters of this command see the [wiki].
 When the current view is associated with an Evernote note (maybe because you just sent it to Evernote or because it is an opened note) you can update the note with this command.
 The [metadata](#metadata) will be updated according to the metadata block and attachments stored in the original Evernote note will be left alone.
 
+`Command Palette` > `Evernote: Revert to version on Evernote`
+
+When the current view is associated with an Evernote note you can replace its contents by the contents of the note stored on the Evernote server.
+
+`Command Palette` > `Evernote: Delete Note`
+
+When the current view is associated with an Evernote note this command moves it to Evernote's Trash.
+
 ### Attachments
 
 `Command Palette` > `Evernote: Attach current file to a note`
@@ -54,6 +62,11 @@ If an URL is provided, the file would be downloaded and uploaded to Evernote.
 The command will open a pallette listing all the attachments of the current note.
 If one is selected it will be downloaded and displayed.
 The download will be done asynchronously as it may take some time for heavy files.
+
+`Command Palette` > `Evernote: Delete Attachment`
+
+The command will open a palette listing all the attachments of the current note.
+If one is selected it will be deleted from the note's contents and from its attachments.
 
 ### Clip as new Note
 
