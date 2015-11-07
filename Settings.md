@@ -23,5 +23,7 @@ Setting                   | Purpose
 `open_single_result`      | when a search returns only one note open it directly skipping the results pallette (defaults to `true`)
 `warn_on_close`           | when closing a modified note without saving to Evernote, offer a choice to save or discard changes (defaults to `true`)
 `gfm_tables`              | enable GFM table syntax (default `true`)
+`default_template`        | a file with a Markdown template for new notes (example: `"Packages/User/EvernoteNote.md"`) only from v2.7.0
+`tab_prefix`              | a string used as a prefix in tabs for notes (default `"Evernote: "`) only from v2.7.0
 `wiki_tables`             | enable Wiki table syntax (default `false`)
 `debug`                   | enables logging in the console
