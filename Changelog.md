@@ -5,7 +5,7 @@
  + Added `default_template` settings to customise new note template
  + CSS style for `body` customises style for the whole note
  + New setting `tab_prefix` to add tag to tab of a note
- + Added Create Notebook command
+ + Added Create Notebook command (thanks to [@avcreation])
  + Added Revert to version on Evernote command
  + Pygments updated to 2.0.2 (solves conflict with OmniMarkupPreviewer see [#106])
  + Fix: embedded metadata is updated when note's info is modified by other clients ([#112])
@@ -80,5 +80,7 @@
 [#22]: https://github.com/bordaigorl/sublime-evernote/issues/22
 [#20]: https://github.com/bordaigorl/sublime-evernote/issues/20
 
+
+[@avcreation]: https://github.com/avcreation
 [@rahul-ramadas]: https://github.com/rahul-ramadas
 [@danielfrg]:     https://github.com/danielfrg
