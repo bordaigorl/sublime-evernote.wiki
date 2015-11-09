@@ -3,10 +3,10 @@
  + Added Delete Note command
  + Added Delete Attachment command
  + Added `default_template` settings to customise new note template
- + CSS style for `body` customises style for the whole note
+ + CSS style for `body` customises style for the whole note (thanks to [@ranmocy])
  + New setting `tab_prefix` to add tag to tab of a note
  + Added Create Notebook command (thanks to [@avcreation])
- + Added Revert to version on Evernote command
+ + Added Revert to version on Evernote command (thanks to [@pimlock])
  + Pygments updated to 2.0.2 (solves conflict with OmniMarkupPreviewer see [#106])
  + Fix: embedded metadata is updated when note's info is modified by other clients ([#112])
  + Fix: better warn on close behaviour
@@ -81,6 +81,8 @@
 [#20]: https://github.com/bordaigorl/sublime-evernote/issues/20
 
 
+[@ranmocy]: https://github.com/ranmocy
+[@pimlock]: https://github.com/pimlock
 [@avcreation]: https://github.com/avcreation
 [@rahul-ramadas]: https://github.com/rahul-ramadas
 [@danielfrg]:     https://github.com/danielfrg
