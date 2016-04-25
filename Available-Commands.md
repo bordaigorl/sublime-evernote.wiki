@@ -8,7 +8,7 @@ All the commands can be found in the command palette (<kbd>CTRL+SHIFT+P</kbd>) w
 This will create a new note containing the HTML version of the markdown code of your active view.
 You will be able to specify the title, tags and notebook either from panels or with a metadata block (see [[Metadata]]).
 
-### Open Note
+### Open/Search Note
 
 `Command Palette` > `Evernote: Open Evernote Note`
 
@@ -18,26 +18,35 @@ This command only handles the main contents of the note and ignores the attachme
 
 For more details about the parameters of this command see [[this page|The-Open-Note-Command]].
 
-### Search Note
-
 `Command Palette` > `Evernote: Search Note`
 
 You will be presented with a prompt where you can write a query in the Evernote query language [documented here](http://dev.evernote.com/doc/articles/search_grammar.php).
 A panel will show the search results from which you can select a note.
 The selected note will be converted in markdown format and opened in a view.
 
-For more details about the parameters of this command see the [wiki].
+For more details about the parameters of this command see [[The-Open-Note-Command]].
 
 ### Update Note
 
 `Command Palette` > `Evernote: Update Evernote Note`
 
 When the current view is associated with an Evernote note (maybe because you just sent it to Evernote or because it is an opened note) you can update the note with this command.
-The [metadata](#metadata) will be updated according to the metadata block and attachments stored in the original Evernote note will be left alone.
+The [[Metadata]] will be updated according to the metadata block and attachments stored in the original Evernote note will be left alone.
 
 `Command Palette` > `Evernote: Revert to version on Evernote`
 
 When the current view is associated with an Evernote note you can replace its contents by the contents of the note stored on the Evernote server.
+
+### Start a new note
+
+`Command Palette` > `Evernote: new empty note`
+
+This command will open a new view with a new note template.
+From there, you can do a `Send to Evernote` to upload the new note to your Evernote.
+The templates are fully customisable, as documented in the [[Creating new notes]] page.
+
+
+### Delete Note
 
 `Command Palette` > `Evernote: Delete Note`
 
@@ -55,7 +64,8 @@ Existing attachments of the selected note will remain untouched.
 
 Asks for a path or URL and inserts it as an attachment to the current note.
 If an URL is provided, the file would be downloaded and uploaded to Evernote.
-**Please Note**: for the time being Sublime Text will freeze during the download/upload operation for large files. Just wait until the transfer is complete.
+
+> **Please Note**: for the time being Sublime Text may freeze during the download/upload operation for large files. Just wait until the transfer is complete.
 
 `Command Palette` > `Evernote: Show Attachments`
 
