@@ -24,7 +24,7 @@ You will be presented with a prompt where you can write a query in the Evernote 
 A panel will show the search results from which you can select a note.
 The selected note will be converted in markdown format and opened in a view.
 
-For more details about the parameters of this command see [[The-Open-Note-Command]].
+For more details about the parameters of this command see [[The Open Note Command]].
 
 ### Update Note
 
