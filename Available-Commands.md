@@ -6,7 +6,7 @@ All the commands can be found in the command palette (<kbd>CTRL+SHIFT+P</kbd>) w
 `Command Palette` > `Evernote: Send to Evernote`
 
 This will create a new note containing the HTML version of the markdown code of your active view.
-You will be able to specify the title, tags and notebook either from panels or with a metadata block ([see below](#metadata))
+You will be able to specify the title, tags and notebook either from panels or with a metadata block (see [[Metadata]]).
 
 ### Open Note
 
