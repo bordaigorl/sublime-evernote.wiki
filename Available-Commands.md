@@ -43,7 +43,7 @@ When the current view is associated with an Evernote note you can replace its co
 
 This command will open a new view with a new note template.
 From there, you can do a `Send to Evernote` to upload the new note to your Evernote.
-The templates are fully customisable, as documented in the [[Creating new notes]] page.
+The templates are fully customisable, as documented in the [[Creating New Notes]] page.
 
 
 ### Delete Note
