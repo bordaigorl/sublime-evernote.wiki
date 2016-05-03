@@ -1,7 +1,7 @@
 The `Evernote.sublime-settings` can be accessed from `Preferences > Package Settings > Evernote`.
 The Default settings can be used as a template for customisation.
 
-The two settings `token` and `noteStoreUrl` are set by the plugin in the [first use](#first-use).
+The two settings `token` and `noteStoreUrl` are set by the plugin in the [First Use](First-Use).
 
 The following settings can be customised:
 
