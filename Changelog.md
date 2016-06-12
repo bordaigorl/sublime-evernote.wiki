@@ -1,3 +1,13 @@
+## v2.7.1
+
++ Fix: solved incompatibility with [Markdown Preview](https://packagecontrol.io/packages/Markdown%20Preview) plugin (fixes [#119])
++ Fix: multiple metadata headers now supported (thanks [@xdutaotao](https://github.com/bordaigorl/sublime-evernote/issues/127#issuecomment-208210297))
++ Fix: long CSS for body now properly supported (fixes [#128])
++ Fix: url/filepath detection fixed for Windows (fixes [#137])
++ **Open note**: accept links as `note_guid` and offer options to load from clipboard/prompt (see [wiki](https://github.com/bordaigorl/sublime-evernote/wiki/The-Open-Note-Command))
++ **Insert Note Link**: now accepts `template` and `to` arguments
+
+
 ## v2.7.0
 
  + Added Delete Note command
@@ -63,6 +73,9 @@
 [wiki]: <https://github.com/bordaigorl/sublime-evernote/wiki/>
 [wiki-md]: <https://github.com/bordaigorl/sublime-evernote/wiki/Supported-Markdown>
 
+[#137]: https://github.com/bordaigorl/sublime-evernote/issues/137
+[#128]: https://github.com/bordaigorl/sublime-evernote/issues/128
+[#119]: https://github.com/bordaigorl/sublime-evernote/issues/119
 [#112]: https://github.com/bordaigorl/sublime-evernote/issues/112
 [#106]: https://github.com/bordaigorl/sublime-evernote/issues/106
 [#51]: https://github.com/bordaigorl/sublime-evernote/issues/51
