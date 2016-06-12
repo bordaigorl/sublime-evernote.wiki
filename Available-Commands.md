@@ -93,6 +93,7 @@ This command shows a list of links to notes present in the currently opened note
 `Command Palette` > `Evernote: Insert link to a note`
 
 Lets you select a note and inserts a link to it in the currently opened one.
+See also [[Getting Note Links]].
 
 ### View note in WebApp/Client
 
