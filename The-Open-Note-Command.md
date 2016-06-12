@@ -6,7 +6,7 @@ it accepts the following arguments:
 
 Argument        | Description
 ----------------|------------------------------------------
-`note_guid`     | The unique id of a note to be opened
+`note_guid`     | The unique id/link of a note to be opened, "clipboard" or "prompt"
 `from_notebook` | A notebook's title
 `with_tags`     | A list of tags
 `by_searching ` | A bool, a string or `{"snippet": template}` (see below)
@@ -31,6 +31,9 @@ The `open_evernote_note` command's arguments control how the note to be opened i
 
 If `note_guid` is specified, the other arguments are ignored and the note with the specified guid is opened, if found.
 This can be helpful in defining a key-binding that opens a favourite note.
+From version 2.7.1, the `note_guid` argument will also accept note links, parsing the guid from the link itself.
+The `note_guid` argument accepts two special values:
+`"clipboard"` (load the guid/link from clipboard) and `"prompt"` (ask the user for a guid/link).
 
 If `note_guid` is not specified then a palette with a list of notes will be shown so the user can select the one to be opened. The notes in the palette are filtered according to the other arguments as follows.
 
