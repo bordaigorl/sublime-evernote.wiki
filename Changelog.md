@@ -1,3 +1,7 @@
+## v2.7.2
+
++ Fix: patching Evernote's SDK to make it compatible with ST 3126 on Linux (fixes [#150])
+
 ## v2.7.1
 
 + Fix: solved incompatibility with [Markdown Preview](https://packagecontrol.io/packages/Markdown%20Preview) plugin (fixes [#119])
@@ -73,6 +77,7 @@
 [wiki]: <https://github.com/bordaigorl/sublime-evernote/wiki/>
 [wiki-md]: <https://github.com/bordaigorl/sublime-evernote/wiki/Supported-Markdown>
 
+[#150]: https://github.com/bordaigorl/sublime-evernote/issues/150
 [#137]: https://github.com/bordaigorl/sublime-evernote/issues/137
 [#128]: https://github.com/bordaigorl/sublime-evernote/issues/128
 [#119]: https://github.com/bordaigorl/sublime-evernote/issues/119
