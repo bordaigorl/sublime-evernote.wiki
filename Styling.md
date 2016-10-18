@@ -31,10 +31,12 @@ Currently the only elements that can be styled in this way are:
  * `pre`
  * `code` this is the style for `code` elements within a `pre` element (blocks)
  * `inline-code` this is the style for inline `code` elements
- * `h1`
+ * `h1`..`h6`
  * `hr`
  * `sup`
  * `blockquote`
+
+Notably, `p` cannot be customised at the moment.
 
 These are only applied to markdown generated using the Wiki or GFM tables syntax (if `wiki_tables` or `gfm_tables` are set to true):
 
