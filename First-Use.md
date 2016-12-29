@@ -11,7 +11,7 @@ This token will be saved in your user settings in the `Evernote.sublime-settings
 
 If you want to revoke access to your notes via the Developer Token, or generate a new one (for example if you accidentally shared yours) just go to
 
-<https://www.evernote.com/AuthorizedServices.action>
+<https://www.evernote.com/api/DeveloperToken.action>
 
 and revoke access to it first and grant access back to the plugin using the "Reconfigure Evernote" command in Sublime Text.
 
